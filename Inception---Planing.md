@@ -13,6 +13,10 @@ General list of product features:
 * guitar tuning  
 
 
+
+
+
+
 Risk Management:
 1. Failure in meeting the timetable.
 2. Display compatibility issues.
