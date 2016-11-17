@@ -1,7 +1,7 @@
-Our Team is working with the agile method:  
+Our Team works with the agile method:  
 first of all, we will prepare a document of requirements.
 than we will divide the work between our teammates.  
-after about 2 weeks, we will have a meet. we will present our intermediate result.  
+after about 2 weeks, we will have a meet. in the meet present our intermediate result.  
 then, we will matching expectations, and plan the next targets.
 
 General list of product features:
