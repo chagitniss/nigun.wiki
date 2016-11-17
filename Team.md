@@ -1,4 +1,4 @@
-#team members:  
+team members:  
 Rivka Armoni, Chagit Nissenboim, Chana Gerber, Efrat Halevi, Tali Yazdi, zohar asulin
  
 Our Differences: all of us are fourth year student college of the Azrieli- Jerusalem College of Engineering.
