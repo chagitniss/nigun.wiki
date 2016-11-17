@@ -46,3 +46,6 @@ using heroku.com
 
 Code sharing:  
 through github.com
+
+Coding Conventions
+Google JavaScript
