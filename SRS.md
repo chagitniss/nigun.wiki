@@ -6,4 +6,4 @@
 
 See the link to Nigun's SRS below...
 
-[](https://github.com/chagitniss/nigun/issues/1)
+[SRS](https://github.com/chagitniss/nigun/issues/1)
