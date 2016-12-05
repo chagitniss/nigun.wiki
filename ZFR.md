@@ -12,5 +12,5 @@ Iteration 2 - RLC
 Iteration 3 - TCS  
 Iteration 4 - FCSP  
   
-[Product Backlog](nigun/Product Backlog.docx)
+[Product Backlog](https://github.com/chagitniss/nigun/blob/master/Product%20Backlog.docx)
 
