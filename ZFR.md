@@ -19,7 +19,7 @@ Iteration 4 - FCSP
 [Source Control](https://github.com/chagitniss/nigun)
 
 ###Product Documentation
-[User manual](https://github.com/chagitniss/nigun/wiki/User-Manual)
+[User manual](https://github.com/chagitniss/nigun/wiki/User-Manual)  
 [Developer manual](https://github.com/chagitniss/nigun/wiki/Dveloper-Manual)
 
 ###Prototype
