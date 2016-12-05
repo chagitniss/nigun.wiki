@@ -12,8 +12,8 @@ Iteration 2 - RLC
 Iteration 3 - TCS  
 Iteration 4 - FCSP  
   
-###[Product Backlog](https://github.com/chagitniss/nigun/blob/master/Product%20Backlog.docx)
-###[Issues board](https://github.com/chagitniss/nigun/projects/1)
+###[Product Backlog](https://github.com/chagitniss/nigun/blob/master/Product%20Backlog.docx)  
+###[Issues board](https://github.com/chagitniss/nigun/projects/1)  
 
 ###Version Control
 [Source Control](https://github.com/chagitniss/nigun)
@@ -22,3 +22,8 @@ Iteration 4 - FCSP
 [User manual](https://github.com/chagitniss/nigun/wiki/User-Manual)
 [Developer manual](https://github.com/chagitniss/nigun/wiki/Dveloper-Manual)
 
+###Prototype
+###[Current prototype version]() 
+
+##Next iteration
+###[Iteration 1-MVP]()
