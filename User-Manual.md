@@ -51,29 +51,25 @@ You do not have to register to Nigun, all possibilities are open!
 
 * Profile - On this page a user can fill in his personal details when s/he registers, and update the details later on.
 
-Common questions and answers for users:
+## Common questions and answers for users:
 
-1. How to sign up?
+### 1. How to sign up?
 
 Navigate to the Home page, click on the button "Rgistration", fill in the requiered details, and then click the "OK" button. You are signed up!
 
-2. Is it possible to surf the web site via mobile phones?
+### 2. Is it possible to surf the web site via mobile phones?
 
 Yes, but we do not have a portable app, so you can access it through your browser like Chrome/Firefox/Explorer, etc.
 
-3. Can i remove an item that I added from my shopping cart?
+### 3.Is there a copyright on the songs on the site and the songs I upload to the site?
 
-Defenetly, you have a "Remove" button on the "Shopping cart page" ther you can maintain your own shopping cart.
-
-4. Does the buy using credit card numbers is safety?
-
-Absolutely. As we develope this web application we made sure to have maximum data security.
-
-Credibility:
+Certainly, a Nigun acting with the approval of ACUM, all material published on the site undergoes a qualified approval.
+  
+## Credibility:
 
 If you try to log in with a user name that does not exist or with not matchig password , the server will return an error indicating the user does not exist or that the password is wrong. If you are not registered you will have to register, if you are a registered user you will have to enter an existing user name, with the right password.
 
-Technical support and reporting bugs
+## Technical support and reporting bugs
 
 For further questions, technical suppport or if you experience a problem while visiting our website please contact the team.
 Contact GitHub API Training Shop Blog About
