@@ -51,17 +51,17 @@ You do not have to register to Nigun, all possibilities are open!
 
 * Profile - On this page a user can fill in his personal details when s/he registers, and update the details later on.
 
-## Common questions and answers for users:
+### Common questions and answers for users:
 
-### 1. How to sign up?
+##### 1. How to sign up?
 
 Navigate to the Home page, click on the button "Rgistration", fill in the requiered details, and then click the "OK" button. You are signed up!
 
-### 2. Is it possible to surf the web site via mobile phones?
+##### 2. Is it possible to surf the web site via mobile phones?
 
 Yes, but we do not have a portable app, so you can access it through your browser like Chrome/Firefox/Explorer, etc.
 
-### 3.Is there a copyright on the songs on the site and the songs I upload to the site?
+##### 3.Is there a copyright on the songs on the site and the songs I upload to the site?
 
 Certainly, a Nigun acting with the approval of ACUM, all material published on the site undergoes a qualified approval.
   
@@ -71,7 +71,4 @@ If you try to log in with a user name that does not exist or with not matchig pa
 
 ## Technical support and reporting bugs
 
-For further questions, technical suppport or if you experience a problem while visiting our website please contact the team.
-Contact GitHub API Training Shop Blog About
-© 2016 GitHub, Inc. Terms Privacy Se
-
+For further questions, technical suppport or if you experience a problem while visiting our website please contact the []
