@@ -24,33 +24,32 @@ The application includes:
   
 How to use the product
 
-Installation:
+**Installation:**
 
-Our product does not requiere installation at all... Paleta is a web site therefor all you need is a web browser. Once you have a web broser you can type the address: http://paletapublishing.azurewebsites.net/#/home and get impressed.
+Our product does not requiere installation at all... Nigun is a web site therefore all you need is a web browser. Once you have a web broser you can type the address and get impressed.
 
-Login and Registration:
+**Login and Registration:**
 
-The system gives you a possibility to register to the website by reporting some personal details as username, password, personal name, email address ans such. To login the system you will requiere to fill in your username and password and you will be connected.
+The system gives you a possibility to register to the website by reporting some personal details as username, password, personal name, email address and such. To login the system you will require to fill in your username and password and you will be connected.
 
-You do not have to register to Paleta, all possibilities are open!
+You do not have to register to Nigun, all possibilities are open!
 
-Paleta website pages:
+**Nigun website pages:**
 
-Home page - The first page of the applications. From this page a user can navigate to any other page. On this page will be some technical details on Paleta, and the most recent published books will be advertised, and and this is the page is where a user can choose sign up (register :)) or login if s/he is registered already.
+* Home page - The first page of the applications. From this page a user can navigate to any other page. On this page will be some technical details on Nigun, new songs on the site, and this is the page is where a user can choose sign up (register :)) or login if s/he is registered already.
 
-Books Catalogue - On these pages a user can view all the publishing house books and some details about each book like it's name, author's name, price, rating, and the back cover summery. a user ca also add a book to his shopping cart from these pages.
+* Stock chords -On this page users can choose the desired song and play according to the chords of a song, also, it will be possible to enter the link of the song.
 
-Paintings Catalogue - On these pages a user can view a gallery of high quality jewish paintings.
 
-Reading tasting - On this page a user can read a whole chapter of each book of the publishing house.
+* Dictionary of chords -On this page the user can view a useful dictionary of chords to play more correctly.
 
-Producing Books - On these pages a user can read information about the proccess of producing books in wich Paleta does it, include editing, grahic and printing.
+* Guitar tuning - On this page the user can set his guitar in a convenient and simple.
 
-Shopping cart - On this page a user can maintain it own hopping cart, to add or remove items from it, to see wich books s/he has already chosen, to check the total amount of buying, and to actually buy the books that s/he wants.
+* Adding a song - On this page the user can upload a song we have not found in the database, with the words and if possible - also a link to the video of the song.
+  
+* Contact - On this page a user can contact Nigun if s/he wishes to by filling in an email address, name, and a contact reason. The system will connect the user to Nigun by sending Nigun an e-mail with the details of the specific user.
 
-Contact - On this page a user can contact Paleta publishing house if s/he wishes to by filling in an email address, name, and a contact reason. The system wll connect the user to Paleta by sending Paleta an e-mail with the details of the specific user.
-
-Profile - On this page a user can fill in his personal details when s/he registers, and update the details later on.
+* Profile - On this page a user can fill in his personal details when s/he registers, and update the details later on.
 
 Common questions and answers for users:
 
