@@ -23,7 +23,7 @@ Iteration 4 - FCSP
 [Developer manual](https://github.com/chagitniss/nigun/wiki/Dveloper-Manual)
 
 ###Prototype
-###[Current prototype version]() 
+###[Current prototype version](http://localhost:39797/index.html#/contact) 
 
 ##Next iteration
 ###[Iteration 1-MVP]()
