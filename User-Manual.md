@@ -61,7 +61,7 @@ Navigate to the Home page, click on the button "Rgistration", fill in the requie
 
 Yes, but we do not have a portable app, so you can access it through your browser like Chrome/Firefox/Explorer, etc.
 
-##### 3.Is there a copyright on the songs on the site and the songs I upload to the site?
+##### 3. Is there a copyright on the songs on the site and the songs I upload to the site?
 
 Certainly, a Nigun acting with the approval of ACUM, all material published on the site undergoes a qualified approval.
   
