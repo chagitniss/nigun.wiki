@@ -16,7 +16,8 @@ The application includes:
 * guitar tuning
 * Information about Nigun's services  
 * upload files    
-* Contanct with Paleta  
+* Chord Dictionary  
+* Contanct with Nigun 
 * Registration and login  
 * "Forget Password"   
 * View and change profile  
