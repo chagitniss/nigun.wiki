@@ -8,16 +8,15 @@ The site will allow users to view overall viewing database tracks chords, lyrics
 
 **Product description:**
 
-NIGUN is a web application.
+Nigun is a web application.
 
 The application includes:  
 
-*database of chords  
-*Paintings catalogue  
-*Information about Paleta's services  
-*Books reading tastings  
-*Books shopping  
-*Contanct with Paleta  
-*Registration and login  
-*"Forget Password"   
-*View and change profile  
+* Stock Chords 
+* guitar tuning
+* Information about Nigun's services  
+* upload files    
+* Contanct with Paleta  
+* Registration and login  
+* "Forget Password"   
+* View and change profile  
