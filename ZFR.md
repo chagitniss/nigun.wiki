@@ -13,7 +13,7 @@ Iteration 3 - TCS
 Iteration 4 - FCSP  
   
 ###[Product Backlog](https://github.com/chagitniss/nigun/blob/master/Product%20Backlog.docx)  
-###[Issues board](https://github.com/chagitniss/nigun/projects/1)  
+###[Issues board](https://github.com/chagitniss/nigun/issues)  
 
 ###Version Control
 [Source Control](https://github.com/chagitniss/nigun)
