@@ -65,10 +65,10 @@ Yes, but we do not have a portable app, so you can access it through your browse
 
 Certainly, a Nigun acting with the approval of ACUM, all material published on the site undergoes a qualified approval.
   
-## Credibility:
+### Credibility:
 
 If you try to log in with a user name that does not exist or with not matchig password , the server will return an error indicating the user does not exist or that the password is wrong. If you are not registered you will have to register, if you are a registered user you will have to enter an existing user name, with the right password.
 
-## Technical support and reporting bugs
+### Technical support and reporting bugs
 
-For further questions, technical suppport or if you experience a problem while visiting our website please contact the []
+For further questions, technical suppport or if you experience a problem while visiting our website please contact the [Team](https://github.com/chagitniss/nigun/wiki/Team)
