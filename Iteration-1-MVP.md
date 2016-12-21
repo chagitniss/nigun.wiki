@@ -16,7 +16,7 @@ Team!!!
 
 * [Issue Board] (https://github.com/chagitniss/nigun/projects/1)
 
-* [Iteration 1 Issues] () 
+* [Iteration 1 Issues] (https://github.com/chagitniss/nigun/issues/15) 
 
 ##### Screenshot of the issues board at the beginning of iteration 1:
 
