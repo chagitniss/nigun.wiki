@@ -24,7 +24,7 @@ Team!!!
 
 ##### Screenshot of the issues board at the end of iteration 1:
 
-![]()
+![](https://github.com/chagitniss/nigun/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%942.png)
 
 ## Points Summery:
 
