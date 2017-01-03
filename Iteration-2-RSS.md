@@ -34,7 +34,7 @@ Screenshot of the issues board at the end of iteration 2:
 ##Related documentations##
 
 Use cases of each feature are listed in our [SRS]() page.
-Class diagram and CRC cards of our data base can be found in our [SDS]() page.
+Class diagram and CRC cards of our data base can be found in our [SDS](https://github.com/chagitniss/nigun/wiki/SDS) page.
 
 ##Tests:##
 
