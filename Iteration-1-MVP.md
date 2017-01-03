@@ -59,6 +59,9 @@ We hope that the project will continue to progress correct rhythm to be ready fo
 we will have to invest time learning the way of working with Git properly.
 
 ## Next iteration:
+* database
+* server side
+* login logout
 
 ### [Iteration 2] (https://github.com/chagitniss/nigun/wiki/RLC)
 
