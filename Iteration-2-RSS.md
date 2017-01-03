@@ -24,12 +24,6 @@ Screenshot of the issues board at the middle of iteration 2:
 
 Screenshot of the issues board at the end of iteration 2: 
 
-##Points Summery:##
-
-* Registration - 4 points.
-* Sign in/out funcionality - 4 points.
-* Continue setting up the database - 5 points.
-#Total: 13 points.#
 
 ##Related documentations##
 
@@ -46,4 +40,7 @@ As soon as we will finish it...
 
 ##Next iteration:##
 
+* login logout
+* server side
+* server controllers
 [Iteration 3 - RC](https://github.com/chagitniss/nigun/wiki/Iteration-3-RC)
