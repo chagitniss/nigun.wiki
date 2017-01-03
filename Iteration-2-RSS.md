@@ -16,7 +16,7 @@ Team!!!
 
 Issue Board
 
-Iteration 2 Issues
+[Iteration 2 Issues](https://github.com/chagitniss/nigun/issues)
 
 Screenshot of the issues board at the beginning of iteration 2: 
 
