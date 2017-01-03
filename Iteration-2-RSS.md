@@ -1,10 +1,10 @@
-# Registration, SignIn, SignOut
+# client, server and database
 
 ##Iteration 2 Goals:
 
-The RSS iteration is about enter more deeply into the code of the application, together with another part of the interface.
+The iteration 2 is about enter more deeply into the code of the application, together with another part of the interface.
 
-In our product RSS includes at first the functionality of registration to the website, and signIn/signOut from the system. Those functions include continue setting up the database, add collections and methods data retrieval and update as needed.
+In our product iteration 2 includes at first the server side of the website, and setting up the database. include continue setting the client pages, add collections and methods data retrieval and update as needed.
 
 Details on our tasks are in the [Product Backlog](https://github.com/chagitniss/nigun/blob/master/Product%20Backlog.docx).
 
