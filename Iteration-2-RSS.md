@@ -6,7 +6,7 @@ The RSS iteration is about enter more deeply into the code of the application, t
 
 In our product RSS includes at first the functionality of registration to the website, and signIn/signOut from the system. Those functions include continue setting up the database, add collections and methods data retrieval and update as needed.
 
-Details on our tasks are in the Product Backlog.
+Details on our tasks are in the [Product Backlog](https://github.com/chagitniss/nigun/blob/master/Product%20Backlog.docx).
 
 ##Roles:
 
