@@ -60,7 +60,7 @@ we will have to invest time learning the way of working with Git properly.
 
 ## Next iteration:
 
-### [Iteration 2] ()
+### [Iteration 2] (https://github.com/chagitniss/nigun/wiki/RLC)
 
 
 
