@@ -1,6 +1,6 @@
-Registration, SignIn, SignOut
+# Registration, SignIn, SignOut
 
-Iteration 2 Goals:
+##Iteration 2 Goals:
 
 The RSS iteration is about enter more deeply into the code of the application, together with another part of the interface.
 
@@ -8,11 +8,11 @@ In our product RSS includes at first the functionality of registration to the we
 
 Details on our tasks are in the Product Backlog.
 
-Roles:
+##Roles:
 
 Team!!!
 
-Issues status:
+#Issues status:
 
 Issue Board
 
