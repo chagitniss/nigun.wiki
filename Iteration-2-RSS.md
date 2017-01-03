@@ -46,4 +46,4 @@ As soon as we will finish it...
 
 ##Next iteration:##
 
-[Iteration 3 - RC]()
+[Iteration 3 - RC](https://github.com/chagitniss/nigun/wiki/Iteration-3-RC)
