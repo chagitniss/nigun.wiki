@@ -41,6 +41,7 @@ As soon as we will finish it...
 ##Next iteration:##
 
 * login logout
-* server side
+* artists page
 * server controllers
-[Iteration 3 - RC](https://github.com/chagitniss/nigun/wiki/Iteration-3-RC)
+
+[Iteration 3](https://github.com/chagitniss/nigun/wiki/Iteration-3-RC)
