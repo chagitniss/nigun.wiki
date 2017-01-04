@@ -24,7 +24,7 @@ Screenshot of the issues board at the beginning of iteration 2:
 Screenshot of the issues board at the end of iteration 2: 
 ![](https://github.com/chagitniss/nigun/blob/master/DOC/%D7%A1%D7%91%D7%91%202%20%D7%90%D7%97%D7%A8%D7%99.png)
 
-###Our code in the meantime:###  
+###Our code in the meantime:###
 https://github.com/chagitniss/nigun/tree/master/NIGUN
 
 ##Related documentations##
