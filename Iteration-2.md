@@ -19,11 +19,10 @@ Issue Board
 [Iteration 2 Issues](https://github.com/chagitniss/nigun/issues)
 
 Screenshot of the issues board at the beginning of iteration 2: 
-
-Screenshot of the issues board at the middle of iteration 2: 
+![](https://github.com/chagitniss/nigun/blob/master/DOC/%D7%A1%D7%91%D7%91%202%20%D7%9C%D7%A4%D7%A0%D7%99.png) 
 
 Screenshot of the issues board at the end of iteration 2: 
-
+![](https://github.com/chagitniss/nigun/blob/master/DOC/%D7%A1%D7%91%D7%91%202%20%D7%90%D7%97%D7%A8%D7%99.png)
 
 ##Related documentations##
 
