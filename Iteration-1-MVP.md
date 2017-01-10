@@ -6,7 +6,7 @@ The MVP iteration is about creating some parts from the different first layers t
 
 In our product MVP includs first user interface with basic functionality - Home page, navigation between the different website pages, and viewing information about the website.
 
-Details on our MVP tasks are in the [Product Backlog.](https://github.com/chagitniss/nigun/blob/master/Product%20Backlog.docx)
+Details on our MVP tasks are in the [Product Backlog.](https://github.com/chagitniss/nigun/blob/master/DOC/Product%20Backlog.docx)
 
 ## Roles:
 
@@ -20,11 +20,11 @@ Team!!!
 
 ##### Screenshot of the issues board at the beginning of iteration 1:
 
-![](https://github.com/chagitniss/nigun/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
+![]https://github.com/chagitniss/nigun/blob/master/DOC/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
 
 ##### Screenshot of the issues board at the end of iteration 1:
 
-![](https://github.com/chagitniss/nigun/blob/master/%D7%AA%D7%9E%D7%95%D7%A0%D7%942.png)
+![](https://github.com/chagitniss/nigun/blob/master/DOC/%D7%AA%D7%9E%D7%95%D7%A0%D7%942.png)
 
 ## Points Summery:
 
