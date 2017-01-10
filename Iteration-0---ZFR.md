@@ -26,4 +26,5 @@ Iteration 4 - FCSP
 ###[Current prototype version](https://github.com/chagitniss/nigun/blob/master/DOC/EX2.zip) 
 
 ##Next iteration
+the next iteration will be about creating some parts from the different first layers to demonstrate the primary capability of the product, and to give the user the initial inspiration from the product.
 ###[Iteration 1-MVP](https://github.com/chagitniss/nigun/wiki/Iteration-1-MVP)
