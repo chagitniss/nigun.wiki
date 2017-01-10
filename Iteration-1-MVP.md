@@ -20,7 +20,7 @@ Team!!!
 
 ##### Screenshot of the issues board at the beginning of iteration 1:
 
-![]https://github.com/chagitniss/nigun/blob/master/DOC/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
+![](https://github.com/chagitniss/nigun/blob/master/DOC/%D7%AA%D7%9E%D7%95%D7%A0%D7%941.png)
 
 ##### Screenshot of the issues board at the end of iteration 1:
 
