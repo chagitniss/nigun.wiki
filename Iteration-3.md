@@ -1,8 +1,9 @@
 
+
+
 Future improvements:
 
-Succeed shared all team members in the project and divide the work properly between them.
-Succeed that all team members will be ready with their tasks on time.
+Proper and fair assignment of the tasks between all team members.
 All team member's are trying to get better performance on github. beside, we are all studying Mlab and working on building our DB.
 
 
