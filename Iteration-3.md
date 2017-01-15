@@ -13,7 +13,7 @@ On the second part we will continue designing the client pages, add collections 
 
 Details on our tasks are in the Product Backlog.
 
-Roles:
+### Roles:
 
 Team!!!
 
