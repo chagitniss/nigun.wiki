@@ -1,1 +1,1 @@
-Welcome to the nigun wiki!
+Welcome to the Nigun wiki!
