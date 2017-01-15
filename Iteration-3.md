@@ -1,4 +1,4 @@
-Iteration 3 Goals:
+# **Iteration 3 Goals:**
 
 On our third iteration we are planning to implement those three pages:
 
@@ -14,14 +14,14 @@ On the second part we will continue designing the client pages, add collections 
 Details on our tasks are in the Product Backlog.
 
 
-Future improvements:
+# Future improvements:
 
 * Proper and fair assignment of the tasks between all team members.
 * All team member's are trying to get better performance on github. 
 * We are all studying Mlab and working on building our DB.
 
 
-Next iteration:
+# Next iteration:
 
 - Design the website's managing page
 - Design the page of adding materials to the site and implementation of the relative functions
