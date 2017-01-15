@@ -13,6 +13,24 @@ On the second part we will continue designing the client pages, add collections 
 
 Details on our tasks are in the Product Backlog.
 
+Roles:
+
+Team!!!
+
+Issues status:
+
+Screenshot of the issues board at the beginning of iteration 2:
+
+
+
+
+### Tests:
+
+Tests will be held by the team.
+
+### Iteration Summery:
+
+As soon as we will finish it...
 
 ### Future improvements:
 
