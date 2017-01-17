@@ -19,12 +19,17 @@ Team!!!
 
 Issues status:
 
+[Iteration 3 Issues](https://github.com/chagitniss/nigun/issues)
+
 Screenshot of the issues board at the beginning of iteration 3:
 
 ![](https://github.com/chagitniss/nigun/blob/master/DOC/Picture1.jpg)
 
 Screenshot of the issues board at the end of iteration 3: 
 ![](https://github.com/chagitniss/nigun/blob/master/DOC/Picture2.jpg)
+
+###Our code in the meantime:###
+https://github.com/chagitniss/nigun/tree/master/NIGUN
 
 ### Tests:
 
