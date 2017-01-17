@@ -19,10 +19,11 @@ Team!!!
 
 Issues status:
 
-Screenshot of the issues board at the beginning of iteration 2:
+Screenshot of the issues board at the beginning of iteration 3:
 
+![](https://github.com/chagitniss/nigun/blob/master/DOC/Picture1.jpg)
 
-
+![](https://github.com/chagitniss/nigun/blob/master/DOC/Picture2.jpg)
 
 ### Tests:
 
