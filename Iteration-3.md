@@ -2,9 +2,9 @@
 
 On our third iteration we are planning to implement those three pages:
 
-* Sign-in
-* Log-out
-* Watching the chords
+* Artists page
+* Artist show page
+* Database update
 
 And also, continue work on another parts of the interface.
 
@@ -27,10 +27,6 @@ Screenshot of the issues board at the beginning of iteration 2:
 ### Tests:
 
 Tests will be held by the team.
-
-### Iteration Summery:
-
-As soon as we will finish it...
 
 ### Future improvements:
 
