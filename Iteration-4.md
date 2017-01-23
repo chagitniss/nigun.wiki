@@ -1,4 +1,4 @@
-Iteration 3 Goals:
+Iteration 4 Goals:
 
 On our fourh iteration we are planning to work on:
 * Implementation of the Song show page 
