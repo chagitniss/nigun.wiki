@@ -8,7 +8,7 @@ On our fourh iteration we are planning to work on:
 
 And also, continue work on another parts of the interface.
 
-In our product iteration 4 includes at first the server side of the website, and setting up the database as part of the implementation of the "Son " page. On the second part we will continue designing the client pages, add collections and methods data retrieval and updates as needed.
+In our product iteration 4 includes at first the server side of the website, and setting up the database as part of the implementation of the "Song show" page. On the second part we will continue designing the client pages, add collections and methods data retrieval and updates as needed.
 
 Details on our tasks are in the Product Backlog.
 
