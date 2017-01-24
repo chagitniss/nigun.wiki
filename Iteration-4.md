@@ -39,8 +39,9 @@ Future improvements:
 Proper and fair assignment of the tasks between all team members.
 All team member's are trying to get better performance on github.
 We are all studying Mlab and working on building our DB.
-Next iteration:
 
-Design the website's managing page
-Design the page of adding materials to the site and implementation of the relative functions
-Iteration 5
+### Next iteration: ###
+
+Closing up all open issues and provide a perfect website for jewish chords and songs!
+
+[Iteration 5](https://github.com/chagitniss/nigun/wiki/Iteration-5)
