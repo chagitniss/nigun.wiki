@@ -1,4 +1,4 @@
-Iteration 4 Goals:
+### Iteration 4 Goals: ###
 
 On our fourh iteration we are planning to work on:
 * Implementation of the Song show page 
@@ -12,11 +12,11 @@ In our product iteration 4 includes at first the server side of the website, and
 
 Details on our tasks are in the Product Backlog.
 
-Roles:
+### Roles: ###
 
 Team!!!
 
-Issues status:
+### Issues status: ###
 
 [Iteration 4 Issues](https://github.com/chagitniss/nigun/issues)
 
@@ -30,11 +30,11 @@ Our code in the meantime:
 
 https://github.com/chagitniss/nigun/tree/master/NIGUN
 
-Tests:
+### Tests: ###
 
 Tests will be held by the team.
 
-Future improvements:
+### Future improvements: ###
 
 Proper and fair assignment of the tasks between all team members.
 All team member's are trying to get better performance on github.
