@@ -22,7 +22,7 @@ Team!!!
 
 Screenshot of the issues board at the beginning of iteration 3:
 
-[]!(https://github.com/chagitniss/nigun/blob/master/DOC/%D7%90%D7%99%D7%98%D7%A8%D7%A6%D7%99%D7%94%204%20%D7%9C%D7%A4%D7%A0%D7%99.jpg)
+![](https://github.com/chagitniss/nigun/blob/master/DOC/%D7%90%D7%99%D7%98%D7%A8%D7%A6%D7%99%D7%94%204%20%D7%9C%D7%A4%D7%A0%D7%99.jpg)
 
 Screenshot of the issues board at the end of iteration 3: 
 
