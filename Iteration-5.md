@@ -38,8 +38,15 @@ Tests will be held by the team.
 
 ### Assessment of the success of the Team-spirit ###
 
+We can say that all the valuse we decided on, at the beginning of the project, were kepted.
+We all tried to respect each other and to be honest and loyal.
+When something did'nt go as planned, all team members were patient and tried to understand what is the reason for the delay. although we can say that if the work was devided differently at the baginning of the project, a lot of unpleasentness were prevented. for an exemple: a team member was complaning about the fact that she did'nt have enough time to finish her task.
 
-Proper and fair assignment of the tasks between all team members.
-All team member's are trying to get better performance on github.
-We are all studying Mlab and working on building our DB.
+### A disscusion about Development process ###
+
+
+
+ 
+
+
 
