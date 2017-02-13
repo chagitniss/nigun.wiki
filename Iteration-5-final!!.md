@@ -18,7 +18,7 @@ Team!!!
 
 ### Issues status: ###
 
-[Iteration 5 Issues](https://github.com/chagitniss/nigun/wiki/Iteration-5-final!!)
+[Iteration 5 Issues](https://github.com/chagitniss/nigun/issues/37)
 
 Screenshot of the issues board at the beginning of iteration 5:
 
