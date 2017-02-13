@@ -1,1 +1,45 @@
-comming soon
+### Iteration 5 Goals: ###
+
+On our fifth iteration we are planning on closing-up all open issues which we are working on right now.
+Thats include:
+
+* Last designs of the website's pages.
+* Finish writing the code of the Search options, which include: search artists and songs by the Alef-Beth letters/ by the song's genre.
+* Manager's page: Managing the DB from the website itself- loading songs as needed and the option of adding a new song and loading artists as needed and the option of adding a new artist.
+* Finish writing the code of the Validation checks when a request for adding a song is received.
+
+In our product iteration 5 includes at first the server side of the website, and setting up the database as part of the implementation of the Manager's page. On the second part we will continue designing the client pages, add collections and methods data retrieval and updates as needed.
+
+Details on our tasks are in the Product Backlog.
+
+### Roles: ###
+
+Team!!!
+
+### Issues status: ###
+
+[Iteration 5 Issues](https://github.com/chagitniss/nigun/issues)
+
+Screenshot of the issues board at the beginning of iteration 5:
+
+![](https://github.com/chagitniss/nigun/blob/master/DOC/%D7%90%D7%99%D7%98%D7%A8%D7%A6%D7%99%D7%94%204%20%D7%90%D7%97%D7%A8%D7%99.jpg)
+
+Screenshot of the issues board at the end of iteration 5: 
+
+
+
+### Our code: ###
+
+https://github.com/chagitniss/nigun/tree/master/NIGUN
+
+### Tests: ###
+
+Tests will be held by the team.
+
+### Assessment of the success of the Team-spirit ###
+
+
+Proper and fair assignment of the tasks between all team members.
+All team member's are trying to get better performance on github.
+We are all studying Mlab and working on building our DB.
+
