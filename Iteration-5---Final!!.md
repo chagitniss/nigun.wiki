@@ -61,6 +61,10 @@ We feel that we choosed a good length for each iteration. At the beginning it wa
 2. Plannning the whole development process before start working is critical and affecting on many (if not all) of the project's components.
 3. We learned that it has to be one member of the team, which will manage the project along all the way and be responsible of deciding which part of the work every one of the team members will get.
 
+At the beginning , we planned to add the option of a user login and uploading chords as a signed user, but because of a lack of time we had to give up on that for now and we decided that every user of the website, will be able to upload chords.
+
+Along the developing procces, we deeled with the problem of   
+
 Github is a very convenient tool to run a project on, from the beginning to the final product. for exmple: the tests we used were very effective and helpful 
 We are all sure that 
 
