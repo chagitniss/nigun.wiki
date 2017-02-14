@@ -34,7 +34,14 @@ https://github.com/chagitniss/nigun/tree/master/NIGUN
 
 ### Tests: ###
 
-Tests will be held by the team.
+Tests will be held by the team.  
+
+###Product documentation###
+[Update Backlog Product]()  
+
+####How to use the site:####   
+in the home page you can see navbar...
+ 
 
 ### Assessment of the success of the Team-spirit ###
 
