@@ -26,7 +26,8 @@ Screenshot of the issues board at the beginning of iteration 5:
 
 Screenshot of the issues board at the end of iteration 5: 
 
-
+![]
+(https://github.com/chagitniss/nigun/blob/master/DOC/%D7%90%D7%99%D7%98%D7%A8%D7%A6%D7%99%D7%94%205%20%D7%90%D7%97%D7%A8%D7%99.png)
 
 ### Our code: ###
 
