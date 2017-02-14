@@ -38,7 +38,7 @@ https://github.com/chagitniss/nigun/tree/master/NIGUN
 Tests will be held by the team.  
 
 ###Product documentation###
-[Update Backlog Product]()  
+[Update Backlog Product](https://github.com/chagitniss/nigun/blob/master/DOC/Update%20Product%20Backlog.docx)  
 
 ####How to use the site:###
 in the home page you can see navbar...
