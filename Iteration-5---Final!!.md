@@ -63,11 +63,15 @@ We feel that we choosed a good length for each iteration. At the beginning it wa
 
 At the beginning , we planned to add the option of a user login and uploading chords as a signed user, but because of a lack of time we had to give up on that for now and we decided that every user of the website, will be able to upload chords.
 
-Along the developing procces, we deeled with the problem of   
+Along the developing procces, we dealt with the problem of lack of planning, and therefore, we had to make a lot of  unexpected changes on the way.  
 
-Github is a very convenient tool to run a project on, from the beginning to the final product. for exmple: the tests we used were very effective and helpful 
-We are all sure that 
+We found Github as a very convenient tool to run a project on, from the beginning to the final product. for examples: the tests we used were very effective and helpful, it helped us with the synchronization between all team members.
 
+### Distribution of the web application ###
+
+Publication of the website by publishing a link to the home page, which will be stored on a cloud server. 
+
+We have plans to publish the code for open source.
 
  
 
