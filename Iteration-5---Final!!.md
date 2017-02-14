@@ -35,7 +35,8 @@ https://github.com/chagitniss/nigun/tree/master/NIGUN
 
 ### Tests: ###
 
-Tests will be held by the team.  
+###Tests inputs: ###
+Due to lack of time determining input of adding a song we used a basic level of security, but we maintained a permanent structure. On the other hand manager page that has has easy access to a database can update, delete data and view and control the substances database updates. One important thing is the possibility that the site uses to contact the site administrators contact page a user can enter data and site managers will direct.
 
 ###Product documentation###
 [Update Backlog Product](https://github.com/chagitniss/nigun/blob/master/DOC/Update%20Product%20Backlog.docx)  
