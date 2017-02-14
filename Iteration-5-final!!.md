@@ -44,6 +44,8 @@ When something did'nt go as planned, all team members were patient and tried to 
 
 ### A disscusion about Development process ###
 
+We feel that we choosed a good length for each iteration. At the beginning it was harder, but with the proggress it became easier. On everage we can say that we sufficed to finish the tasks we intended for each iteration.
+
 
 
  
