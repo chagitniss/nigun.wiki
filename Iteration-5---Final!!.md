@@ -58,7 +58,7 @@ We feel that we choosed a good length for each iteration. At the beginning it wa
 
 1. The most important thing in the project is the division of labor.
 2. Plannning the whole development process before start working is critical and affecting on many (if not all) of the project's components.
-3. We learned that it has to be one member of the team, which will manage the project along all the way and be responsible of deciding which part of the work every one of the team member will get.
+3. We learned that it has to be one member of the team, which will manage the project along all the way and be responsible of deciding which part of the work every one of the team members will get.
 
 Github is a very convenient tool to run a project on, from the beginning to the final product. for exmple: the tests we used were very effective and helpful 
 We are all sure that 
